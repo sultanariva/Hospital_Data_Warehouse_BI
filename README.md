@@ -1,5 +1,7 @@
 # Dokumentasi Data Warehouse dan Dashboard Layanan Rumah Sakit (Hospital)
 
+Repositori: https://github.com/sultanariva/Hospital_Data_Warehouse_BI
+
 **Studi kasus:** layanan rumah sakit (rawat inap, rawat jalan, dan gawat darurat)
 **Sumber data:** `hospital_oltp` (5 tabel, 71.357 baris)
 **Data warehouse:** `hospital_dw` (star schema: 6 dimensi + 4 fact table)
