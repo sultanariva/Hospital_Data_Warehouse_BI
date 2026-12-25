@@ -1,0 +1,23 @@
+WARNING: Using java from path
+DEBUG: Getting java.home from java settings
+DEBUG: _PENTAHO_JAVA_HOME=C:\Program Files\Java\jdk-11.0.32.1
+DEBUG: _PENTAHO_JAVA=C:\Program Files\Java\jdk-11.0.32.1\bin\java.exe
+
+C:\pdi-ce-10.2.0.0-222\data-integration>"C:\Program Files\Java\jdk-11.0.32.1\bin\java.exe"  --add-opens=java.base/sun.net.www.protocol.jar=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.security=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.file=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.ftp=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.https=ALL-UNNAMED --add-opens=java.base/sun.reflect.misc=ALL-UNNAMED --add-opens=java.management/javax.management=ALL-UNNAMED --add-opens=java.management/javax.management.openmbean=ALL-UNNAMED --add-opens=java.naming/com.sun.jndi.ldap=ALL-UNNAMED --add-opens=java.base/java.math=ALL-UNNAMED --add-opens=java.base/sun.nio.ch=ALL-UNNAMED --add-opens=java.base/java.nio=ALL-UNNAMED --add-opens=java.security.jgss/sun.security.krb5=ALL-UNNAMED  "-Xms1024m" "-Xmx2048m" "-Djava.library.path=libswt\win64;native-lib\win64;..\native-lib\win64;/bin" -Djava.locale.providers=COMPAT,SPI "-DKETTLE_HOME=" "-DKETTLE_REPOSITORY=" "-DKETTLE_USER=" "-DKETTLE_PASSWORD=" "-DKETTLE_PLUGIN_PACKAGES=" "-DKETTLE_LOG_SIZE_LIMIT=" "-DKETTLE_JNDI_ROOT=" "-Dorg.eclipse.swt.browser.DefaultType=edge" -jar launcher\launcher.jar -lib ..\libswt\win64;native-lib\win64;..\native-lib\win64  -main org.pentaho.di.kitchen.Kitchen -initialDir "C:\pdi-ce-10.2.0.0-222\data-integration"\ /file:"C:\Users\AXIOO\Documents\BI\hospital_etl\pentaho\01_run_paket1.kjb" /level:Basic 
+2026-12-16 13:34:27.534 - Kitchen - Logging is at level : Basic
+2026-12-16 13:34:27.551 - Kitchen - Start of run.
+2026-12-16 13:34:29.888 - 01_run_paket1_dim_patient - Start of job execution
+2026-12-16 13:34:30.046 - 01_run_paket1_dim_patient - Starting entry [01_etl_dim_patient]
+2026-12-16 13:34:30.176 - Carte - Installing timer to purge stale objects after 1440 minutes.
+2026-12-16 13:34:30.178 - 01_etl_dim_patient - Dispatching started for transformation [01_etl_dim_patient]
+2026-12-16 13:34:34.742 - Table input - patients.0 - Finished reading query, closing connection
+2026-12-16 13:34:34.744 - Table input - patients.0 - Finished processing (I=5000, O=0, R=0, W=5000, U=0, E=0)
+2026-12-16 13:34:34.929 - If field value is null.0 - Finished processing (I=0, O=0, R=5000, W=5000, U=0, E=0)
+2026-12-16 13:34:35.165 - Dimension lookup/update - dim_patient.0 - Finished processing (I=5000, O=5000, R=5000, W=5000, U=0, E=0)
+2026-12-16 13:34:35.181 - 01_run_paket1_dim_patient - Starting entry [Bersihkan baris Unknown]
+2026-12-16 13:34:35.205 - 01_run_paket1_dim_patient - Finished job entry [Bersihkan baris Unknown] (result=[true])
+2026-12-16 13:34:35.206 - 01_run_paket1_dim_patient - Finished job entry [01_etl_dim_patient] (result=[true])
+2026-12-16 13:34:35.206 - 01_run_paket1_dim_patient - Job execution finished
+2026-12-16 13:34:35.211 - Kitchen - Finished!
+2026-12-16 13:34:35.212 - Kitchen - Start=2026/12/16 13:34:29.883, Stop=2026/12/16 13:34:35.212
+2026-12-16 13:34:35.212 - Kitchen - Processing ended after 5 seconds.
